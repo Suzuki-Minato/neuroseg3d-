@@ -1,0 +1,16 @@
+# nnU-Net v2 (NeuroSeg3D). Inference, evaluation, training.
+# conda env create -f environments/nnunet.yml && conda activate neuroseg3d-nnunet
+name: neuroseg3d-nnunet
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch==2.6.0
+      - nnunetv2==2.6.4
+      - connected-components-3d==3.26.1
+      - scipy
+      - tifffile
+      - imagecodecs
+      - huggingface_hub

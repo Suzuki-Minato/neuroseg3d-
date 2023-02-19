@@ -1,0 +1,46 @@
+{
+  "title": "NeuroSeg3D: cross-species 3D soma segmentation in label-free microscopy",
+  "upload_type": "software",
+  "description": "<p><strong>NeuroSeg3D</strong> is an open benchmark and toolkit for 3D neuronal soma segmentation in label-free microscopy (DGC and oblique illumination). It includes training code for nnU-Net v2, 3D U-Net, StarDist3D, Cellpose 3, Cellpose-SAM, and micro-SAM; evaluation utilities; and the <code>neuroseg</code> package for data download, Hub-based inference, and full benchmark reproduction.</p><p>Repository: <a href=\"https://github.com/suzuki-minato/neuroseg3d\">https://github.com/suzuki-minato/neuroseg3d</a>. Dataset: <a href=\"https://doi.org/10.5281/zenodo.19812777\">https://doi.org/10.5281/zenodo.19812777</a>. Models: <a href=\"https://huggingface.co/suzuki-minato/neuroseg3d\">https://huggingface.co/suzuki-minato/neuroseg3d</a>.</p>",
+  "creators": [
+    {
+      "name": "suzuki-minato",
+      "affiliation": "Independent"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "NeuroSeg3D",
+    "3D segmentation",
+    "neurons",
+    "soma",
+    "label-free microscopy",
+    "Dodt gradient contrast",
+    "oblique illumination",
+    "deep learning",
+    "benchmark",
+    "nnU-Net",
+    "Cellpose",
+    "StarDist",
+    "micro-SAM"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19812777",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/suzuki-minato/neuroseg3d",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/suzuki-minato/neuroseg3d",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
